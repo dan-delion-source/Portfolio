@@ -63,3 +63,4 @@ html:has(.cert-preview[open]){overflow:hidden}
  .portfolio>header nav a{display:inline-flex;align-items:center;min-height:38px}
  .portfolio :is(section,footer)[id]{scroll-margin-top:125px}
 }
+.brand-mark{vertical-align:middle;margin-right:8px}

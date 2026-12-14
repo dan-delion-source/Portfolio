@@ -19,7 +19,7 @@ const curated: Project[] = [
  {name:'Nyae',repo:'Cat-Fished-Scanner', liveUrl:'https://facialscanner.vercel.app/',image:'facialscanner',category:'Interactive camera',description:'A mock biometric scanner turns a sequence of poses into a playful cat video.'},
  {"name": "Simple Weather Forecast", "repo": "Simple-Weather-Forcast", liveUrl:'https://simple-weather-forcast.vercel.app/', "category": "Weather", "description": "A JavaScript weather app for checking current conditions.", "image": "Weather"},
  {"name": "YouTube Downloader", "repo": "Youtube-Downloader", "category": "Media tools", "description": "Download video or audio with yt-dlp and FFmpeg.", "image": "Youtube"},
- {"name": "Security+ Practice Room", "image": "Security+ Practice Room", "repo": "MockTest-Security-", "liveUrl": "https://mocktest-ten-sage.vercel.app/", "category": "Exam preparation", "description": "Practice question sets with saved progress, flagged answers, and explanations."},
+ {"name": "Security+ Practice Room", "image": "security-plus-practice-room", "repo": "MockTest-Security-", "liveUrl": "https://mocktest-ten-sage.vercel.app/", "category": "Exam preparation", "description": "Practice question sets with saved progress, flagged answers, and explanations."},
  {"name": "Operation Ghost Checkout", "repo": "OperationGhostCheckout", "category": "Digital forensics", "description": "A story-driven workspace for investigating a fictional insider threat."},
  {"name": "Universal Video Downloader", "image": "Universal Video Downloader", "repo": "Universal-video-downloader", "category": "Local applications", "description": "Find videos on a webpage and choose the quality from a local Preact interface."},
  {"name": "Wazuh SOC Lab", "repo": "SOC-Lab", "category": "Security monitoring", "description": "A VMware lab for exploring endpoint events and alert investigation with Wazuh."},
@@ -57,7 +57,7 @@ export const tryHackMe = 'https://tryhackme.com/p/danhneturopui';
 export const certifications = [
     {
         name: "Security+",
-        image: "/certifications/Security +.png",
+        image: "/certifications/security-plus.png",
         issuer: "CompTIA",
         year: "2026",
     },
