@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Python",
+    "color": "#3776AB",
+    "file": "python"
+  },
+  {
+    "name": "JavaScript",
+    "color": "#F7DF1E",
+    "file": "javascript"
+  },
+  {
+    "name": "C",
+    "color": "#A8B9CC",
+    "file": "c"
+  },
+  {
+    "name": "C++",
+    "color": "#00599C",
+    "file": "c-"
+  },
+  {
+    "name": "Java",
+    "color": "#ED8B00",
+    "file": "java"
+  },
+  {
+    "name": "HTML",
+    "color": "#E34F26",
+    "file": "html"
+  },
+  {
+    "name": "CSS",
+    "color": "#1572B6",
+    "file": "css"
+  },
+  {
+    "name": "Bash",
+    "color": "#4EAA25",
+    "file": "bash"
+  },
+  {
+    "name": "React",
+    "color": "#61DAFB",
+    "file": "react"
+  },
+  {
+    "name": "Next.js",
+    "color": "#ffffff",
+    "file": "next-js"
+  },
+  {
+    "name": "MySQL",
+    "color": "#4479A1",
+    "file": "mysql"
+  },
+  {
+    "name": "Firebase",
+    "color": "#FFCA28",
+    "file": "firebase"
+  },
+  {
+    "name": "Supabase",
+    "color": "#3ECF8E",
+    "file": "supabase"
+  },
+  {
+    "name": "Docker",
+    "color": "#2496ED",
+    "file": "docker"
+  },
+  {
+    "name": "AWS",
+    "color": "#FF9900",
+    "file": "aws"
+  },
+  {
+    "name": "VS Code",
+    "color": "#007ACC",
+    "file": "vs-code"
+  },
+  {
+    "name": "Vercel",
+    "color": "#ffffff",
+    "file": "vercel"
+  },
+  {
+    "name": "Jupyter",
+    "color": "#F37626",
+    "file": "jupyter"
+  },
+  {
+    "name": "Figma",
+    "color": "#F24E1E",
+    "file": "figma"
+  },
+  {
+    "name": "Photoshop",
+    "color": "#31A8FF",
+    "file": "photoshop"
+  },
+  {
+    "name": "Nmap",
+    "color": "#7B79F5",
+    "file": "nmap"
+  },
+  {
+    "name": "Wireshark",
+    "color": "#1679A7",
+    "file": "wireshark"
+  },
+  {
+    "name": "Metasploit",
+    "color": "#2596CD",
+    "file": "metasploit"
+  },
+  {
+    "name": "Burp Suite",
+    "color": "#FF6633",
+    "file": "burp-suite"
+  },
+  {
+    "name": "Wazuh",
+    "color": "#3585f9",
+    "file": "wazuh"
+  },
+  {
+    "name": "SIEM",
+    "color": "#6366F1",
+    "file": "siem"
+  },
+  {
+    "name": "John the Ripper",
+    "color": "#fc4",
+    "file": "john"
+  },
+  {
+    "name": "Hydra",
+    "color": "#00E676",
+    "file": "hydra"
+  },
+  {
+    "name": "MS Office",
+    "color": "#D83B01",
+    "file": "ms-office"
+  }
+]

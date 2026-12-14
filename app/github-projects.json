@@ -1,0 +1,134 @@
+[
+  {
+    "name": "AI-Based-Phishing-URL-Detection-System",
+    "repo": "AI-Based-Phishing-URL-Detection-System",
+    "category": "Python",
+    "description": "Machine learning-powered phishing URL detector built with Python, Flask, and Random Forest classification."
+  },
+  {
+    "name": "Arch-Hyprland-Installation",
+    "repo": "Arch-Hyprland-Installation",
+    "category": "HTML",
+    "description": "A step-by-step interactive guide to installing Arch Linux, configuring Hyprland, and customizing a Linux desktop."
+  },
+  {
+    "name": "Cat-Fished-Scanner",
+    "repo": "Cat-Fished-Scanner",
+    "category": "JavaScript",
+    "description": "A playful browser-based biometric scanner that turns guided camera poses into a kawaii cat-themed video."
+  },
+  {
+    "name": "Connect-test",
+    "repo": "Connect-test",
+    "category": "TypeScript",
+    "description": "Connect is a full-stack social platform prototype built with Next.js, Supabase, and real-time features."
+  },
+  {
+    "name": "dan-delion-source",
+    "repo": "dan-delion-source",
+    "category": "Repository",
+    "description": "My GitHub profile README featuring projects, skills, and my journey through software development and cybersecurity."
+  },
+  {
+    "name": "Dan-Portfolio",
+    "repo": "Dan-Portfolio",
+    "category": "TypeScript",
+    "description": "Personal developer portfolio showcasing projects, technical skills, and certifications with Next.js and React."
+  },
+  {
+    "name": "Diamond-Rush-Web-APP-Revival-",
+    "repo": "Diamond-Rush-Web-APP-Revival-",
+    "category": "TypeScript",
+    "description": "Bringing the classic J2ME game Diamond Rush to modern browsers with Next.js, CheerpJ, and FreeJ2ME."
+  },
+  {
+    "name": "DotFiles",
+    "repo": "DotFiles",
+    "category": "QML",
+    "description": "Yozora: a customizable CachyOS/Arch Hyprland desktop with QuickShell, theming, and automated installation."
+  },
+  {
+    "name": "GitYoink",
+    "repo": "GitYoink",
+    "category": "Python",
+    "description": "Interactive terminal tool to browse GitHub repositories and selectively download files or folders."
+  },
+  {
+    "name": "Guide-to-CTF-s",
+    "repo": "Guide-to-CTF-s",
+    "category": "HTML",
+    "description": "Beginner-friendly Capture the Flag guide covering reconnaissance, web security, OSINT, and privilege escalation."
+  },
+  {
+    "name": "Minecraft-Seed-Map",
+    "repo": "Minecraft-Seed-Map",
+    "category": "C",
+    "description": "Interactive Minecraft Java seed explorer with biome maps, structure finders, and a Cubiomes-powered engine."
+  },
+  {
+    "name": "MockTest-Security-",
+    "repo": "MockTest-Security-",
+    "category": "JavaScript",
+    "description": "Security+ practice exam app with 414 questions, progress saving, explanations, and responsive test navigation."
+  },
+  {
+    "name": "OperationGhostCheckout",
+    "repo": "OperationGhostCheckout",
+    "category": "HTML",
+    "description": "Operation Ghost Checkout: a browser-based incident response CTF investigating an insider threat through 14 flags."
+  },
+  {
+    "name": "Simple-Weather-Forcast",
+    "repo": "Simple-Weather-Forcast",
+    "category": "JavaScript",
+    "description": "Aura Weather: responsive weather dashboard with live forecasts, air quality metrics, and animated backgrounds."
+  },
+  {
+    "name": "SOC-Lab",
+    "repo": "SOC-Lab",
+    "category": "Repository",
+    "description": "A hands-on VMware and Wazuh SOC lab for endpoint monitoring, alert analysis, and security investigation practice."
+  },
+  {
+    "name": "TECHRADAR",
+    "repo": "TECHRADAR",
+    "category": "HTML",
+    "description": "Web reconnaissance dashboard for technology fingerprinting, DNS, ports, TLS, and security header analysis."
+  },
+  {
+    "name": "Universal-video-downloader",
+    "repo": "Universal-video-downloader",
+    "category": "Python",
+    "description": "Placeholder repository for a future universal video downloader project"
+  },
+  {
+    "name": "vibeshield",
+    "repo": "vibeshield",
+    "category": "Python",
+    "description": "Local cybersecurity scanner with a React dashboard, Python backend, evidence-based findings, and PDF/JSON reports."
+  },
+  {
+    "name": "Wallpapers",
+    "repo": "Wallpapers",
+    "category": "Repository",
+    "description": "Curated wallpaper collection for Linux desktop customization, featuring images for Hyprland and QuickShell."
+  },
+  {
+    "name": "Weakweb",
+    "repo": "Weakweb",
+    "category": "Python",
+    "description": "Intentionally vulnerable Flask and SQLite e-commerce lab with 15 security exercises for local testing."
+  },
+  {
+    "name": "Youtube-Downloader",
+    "repo": "Youtube-Downloader",
+    "category": "TypeScript",
+    "description": "MediaHub: Next.js and yt-dlp web app for downloading YouTube video and audio in multiple formats."
+  },
+  {
+    "name": "Zombie-Network-Simulation",
+    "repo": "Zombie-Network-Simulation",
+    "category": "TypeScript",
+    "description": "Interactive malware propagation simulator with network topologies, defensive controls, and live analytics."
+  }
+]
